@@ -10,7 +10,7 @@
 
 | #Player Name | #Number of Wins |
 |-------------|----------------|
-| <B><font size="+6">Amy</B>         | 0              |
+| <B><font size="+6">Amy</B></font>         | 0              |
 | ###Joe         | 0              |
 |## Lucie       | 0              |
 | #Mike        | 0              |
